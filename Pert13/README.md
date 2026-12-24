@@ -48,7 +48,7 @@ php artisan test
 ## 5. Screenshot Route (`routes/api.php`)
 ![routes/api.php](screenshoot/api-php.png)
 
-![php artisan route:list --path=api](screenshoot/route-list.png)
+![php artisan route:list --path=api](screenshoot/routes.png)
 
 ## 6. Percobaan Hasil API per Route
 
