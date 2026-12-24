@@ -46,7 +46,22 @@ php artisan test
 ```
 
 ## 5. Screenshot Route (`routes/api.php`)
-![routes/api.php](screenshoot/api-php.png)
+## 3. Screenshot Route (`routes/api.php`)
+ 
+| Resource | Method | Endpoint | Controller |
+| :--- | :--- | :--- | :--- |
+| Buku | GET | `/api/buku/get` | `BukuController@index` |
+| Buku | POST | `/api/buku/create` | `BukuController@store` |
+| Buku | PATCH | `/api/buku/update/{id}` | `BukuController@update` |
+| Buku | DELETE | `/api/buku/delete/{id}` | `BukuController@destroy` |
+| Anggota | GET | `/api/anggota/get` | `AnggotaController@index` |
+| Anggota | POST | `/api/anggota/create` | `AnggotaController@store` |
+| Anggota | PATCH | `/api/anggota/update/{id}` | `AnggotaController@update` |
+| Anggota | DELETE | `/api/anggota/delete/{id}` | `AnggotaController@destroy` |
+| Pinjam Buku | GET | `/api/pinjam-buku/get` | `PeminjamanBukuController@index` |
+| Pinjam Buku | POST | `/api/pinjam-buku/create` | `PeminjamanBukuController@store` |
+| Pinjam Buku | PATCH | `/api/pinjam-buku/update/{id}` | `PeminjamanBukuController@update` |
+| Pinjam Buku | DELETE | `/api/pinjam-buku/delete/{id}` | `PeminjamanBukuController@destroy` |
 
 ![php artisan route:list --path=api](screenshoot/routes.png)
 
